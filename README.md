@@ -5,7 +5,8 @@ input
 
 output will be like this 
 
-<img width="1536" height="691" alt="image" src="https://github.com/user-attachments/assets/e7df1ffe-9cd3-4647-9bea-fc7493fc7bdc" />
+<img width="1536" height="575" alt="image" src="https://github.com/user-attachments/assets/b494f8e0-3d47-4b4f-8a39-8fe57e97ecb3" />
+
 
 
 
